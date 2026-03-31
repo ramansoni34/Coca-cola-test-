@@ -1,0 +1,227 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+.navbar{
+    height: 10vh;
+    width: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: black;
+    color: red;
+    border-bottom: 4px solid;
+    animation: color-change ease 15s infinite;
+}
+
+.logo{
+    font-size: 50px;
+    margin-right: 200px;
+    padding: 40px;
+    margin-top: 15px;
+}
+
+.menu{
+    margin-right: 90px;
+}
+
+.menu a{
+    font-size: 25px;
+    margin-right: 60px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+    animation: color-change ease 15s infinite;
+}
+
+.menu a:hover{
+    border: 2.5px solid ;
+    border-radius: 15px;
+    backdrop-filter: blur(20px);
+    color: rgb(39, 33, 33);
+}
+
+
+
+/* hero section */
+
+
+@keyframes move{
+    0%{
+        right: 0px;
+        opacity: 1;
+        
+    }
+
+    20%{
+        right: 40%;
+        opacity: 1;
+    }
+
+    
+    50%{
+        right: 120%;
+        opacity: 1;
+    }
+
+    100%{
+        right: 120%;
+        opacity: 1;
+    }
+}
+
+@keyframes color-change{
+    0%,33%{
+        background-color: #B60000;
+        color: black;
+    }
+    34%,66%{
+        background-color: black;
+        color: white;
+    }
+
+    67%,99%{
+        background-color:#CAE6F1;
+        color: black;
+    }
+
+}
+
+.hero{
+    
+    height: 90vh;
+    width: 100%;
+    background-color:#B60000;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    animation: color-change ease 15s infinite;
+}
+
+.hero .imgii img{
+    animation: move ease 15s infinite;
+    position: relative;
+}
+
+ .imgii .img1 img{
+    position: absolute;
+    height: 220px;
+    width: auto;
+    top: 210px;
+    opacity: 0;
+    animation-delay: 0s;
+      
+}
+
+.imgii .img2 img{
+    position: absolute;
+    height: 220px;
+    width: auto;
+    top: 210px;
+    opacity: 0;
+    animation-delay: 5s;
+}
+
+.imgii .img3 img{
+    position: absolute;
+    height: 250px;
+    width: auto;
+    top: 210px;
+    animation-delay: 10s;
+    opacity: 0;
+}
+
+.hero .detail1{
+    position: absolute;
+    top: 550px;
+    right: 880px;
+    font-size: 18px;
+   
+}
+
+.hero .detail2{
+    position: absolute;
+    top: 550px;
+    left: 680px;
+    font-size: 18px;
+   
+}
+
+
+
+
+.footer{
+    height: 75vh;
+    width: auto;
+    background-color: 	#100707;
+    
+
+}
+
+.footer .first{
+    height: 10vh;
+    width: auto;
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    
+}
+
+.footer .first .logo{
+    color: white;
+    font-size: 40px;
+    position: absolute;
+    top: 0px;
+    left: 20px;
+    position: absolute;
+}
+
+.footer .first a{
+    position:absolute;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    border: 2px solid white;
+    border-radius: 40px;
+    padding: 10px;
+    top: 40px;
+    right: 40px;
+}
+
+.link-boxes{
+    border-top: 2px solid white;
+    width: '100%';
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 40px;
+    font-size: 20px;
+        height: 10vh;
+}
+
+.box .link-name{
+    font-weight: bold;
+    font-size: 50px;
+    border-bottom: 2px solid white;
+}
+
+.box li{
+    list-style: none;
+    color: white;
+    margin: 20px;
+    margin-bottom: 40px;
+}
+
+.box li a{
+    text-decoration: none;
+    color: white;
+
+}
